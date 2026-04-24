@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7A6FC7FC95D1BC07C6F2684D /* TranscriptionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259AE879CB93EBD6421DDA13 /* TranscriptionViewModel.swift */; };
+		88C8B93A57B8BC6DBAADF390 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9498070382A0C3D60830E129 /* LoadingView.swift */; };
+		8FF809BA3AB4638040A79567 /* ModelVariant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D25110DCCAC8D831D8DB43B /* ModelVariant.swift */; };
+		923CA3486671FD0C6DD6F27C /* FluidAudio in Frameworks */ = {isa = PBXBuildFile; productRef = 03BCC37121F616FC352027A4 /* FluidAudio */; };
+		92712BBBDBC9165AB7608A14 /* ParakeetEOUApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C479EF39E5C393C2CDFD3C /* ParakeetEOUApp.swift */; };
+		B263FE2B88D3EA430EEC9D2C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60E9E8D5827101980F6C63D1 /* ContentView.swift */; };
+		BF20706DBB6FAC699539A392 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 654B76DA9774E22AA3F0B9EA /* SettingsView.swift */; };
+		DF3ADEAE304267F276A92B56 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8138C60ACC86794B285E15C2 /* Assets.xcassets */; };
+		F9446077195479EDC59EEE2A /* MicrophoneCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4638CDD4907BD5D2D447C50E /* MicrophoneCaptureManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04C479EF39E5C393C2CDFD3C /* ParakeetEOUApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParakeetEOUApp.swift; sourceTree = "<group>"; };
+		259AE879CB93EBD6421DDA13 /* TranscriptionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionViewModel.swift; sourceTree = "<group>"; };
+		4638CDD4907BD5D2D447C50E /* MicrophoneCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneCaptureManager.swift; sourceTree = "<group>"; };
+		5D25110DCCAC8D831D8DB43B /* ModelVariant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelVariant.swift; sourceTree = "<group>"; };
+		60E9E8D5827101980F6C63D1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		654B76DA9774E22AA3F0B9EA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8138C60ACC86794B285E15C2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9498070382A0C3D60830E129 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		CEFBB0AE276CE3C63CE15C79 /* ParakeetEOU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParakeetEOU.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DDADEF50ABF696992E3F0F1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				923CA3486671FD0C6DD6F27C /* FluidAudio in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		43B54E0EEE99F771DEFBABD0 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				60E9E8D5827101980F6C63D1 /* ContentView.swift */,
+				9498070382A0C3D60830E129 /* LoadingView.swift */,
+				4638CDD4907BD5D2D447C50E /* MicrophoneCaptureManager.swift */,
+				5D25110DCCAC8D831D8DB43B /* ModelVariant.swift */,
+				04C479EF39E5C393C2CDFD3C /* ParakeetEOUApp.swift */,
+				654B76DA9774E22AA3F0B9EA /* SettingsView.swift */,
+				259AE879CB93EBD6421DDA13 /* TranscriptionViewModel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6B6F35DCA5C418DA92975183 = {
+			isa = PBXGroup;
+			children = (
+				BD2309F5300E27FC7713DF5E /* Resources */,
+				43B54E0EEE99F771DEFBABD0 /* Sources */,
+				C1AAE1B757EC1BDBF745A413 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BD2309F5300E27FC7713DF5E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8138C60ACC86794B285E15C2 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C1AAE1B757EC1BDBF745A413 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CEFBB0AE276CE3C63CE15C79 /* ParakeetEOU.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		024A9BD4FF6A3FAD0E0AF736 /* ParakeetEOU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFAAE9E9F54C757BF6A52FAC /* Build configuration list for PBXNativeTarget "ParakeetEOU" */;
+			buildPhases = (
+				33CC45301FB733D4B19D9CDA /* Sources */,
+				E3DCDA612C6B1971635FFCDD /* Resources */,
+				DDADEF50ABF696992E3F0F1F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParakeetEOU;
+			packageProductDependencies = (
+				03BCC37121F616FC352027A4 /* FluidAudio */,
+			);
+			productName = ParakeetEOU;
+			productReference = CEFBB0AE276CE3C63CE15C79 /* ParakeetEOU.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EC5772DA59213C0052B06F7A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					024A9BD4FF6A3FAD0E0AF736 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A382FDC663877FB9004991F1 /* Build configuration list for PBXProject "ParakeetEOU" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6B6F35DCA5C418DA92975183;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DD3C4655AAF0BFDC9097C5C6 /* XCRemoteSwiftPackageReference "fluidaudio" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				024A9BD4FF6A3FAD0E0AF736 /* ParakeetEOU */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E3DCDA612C6B1971635FFCDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF3ADEAE304267F276A92B56 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		33CC45301FB733D4B19D9CDA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B263FE2B88D3EA430EEC9D2C /* ContentView.swift in Sources */,
+				88C8B93A57B8BC6DBAADF390 /* LoadingView.swift in Sources */,
+				F9446077195479EDC59EEE2A /* MicrophoneCaptureManager.swift in Sources */,
+				8FF809BA3AB4638040A79567 /* ModelVariant.swift in Sources */,
+				92712BBBDBC9165AB7608A14 /* ParakeetEOUApp.swift in Sources */,
+				BF20706DBB6FAC699539A392 /* SettingsView.swift in Sources */,
+				7A6FC7FC95D1BC07C6F2684D /* TranscriptionViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		182C37D2EA6F215E5B462A4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		755BCCC4964F5B94C1F18B9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/ParakeetEOU.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TA92TEWDS4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sdesai.ParakeetEOU;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7A573F8086834A187F83DC9B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/ParakeetEOU.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TA92TEWDS4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sdesai.ParakeetEOU;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A7858F4DFDBD4D964894A177 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A382FDC663877FB9004991F1 /* Build configuration list for PBXProject "ParakeetEOU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7858F4DFDBD4D964894A177 /* Debug */,
+				182C37D2EA6F215E5B462A4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FFAAE9E9F54C757BF6A52FAC /* Build configuration list for PBXNativeTarget "ParakeetEOU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A573F8086834A187F83DC9B /* Debug */,
+				755BCCC4964F5B94C1F18B9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DD3C4655AAF0BFDC9097C5C6 /* XCRemoteSwiftPackageReference "fluidaudio" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/fluidinference/fluidaudio";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		03BCC37121F616FC352027A4 /* FluidAudio */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DD3C4655AAF0BFDC9097C5C6 /* XCRemoteSwiftPackageReference "fluidaudio" */;
+			productName = FluidAudio;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EC5772DA59213C0052B06F7A /* Project object */;
+}
